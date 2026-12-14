@@ -1,0 +1,32 @@
+{
+  "nombre": "Topología Base - Red de Switches/Racks (9 nodos, 12 enlaces)",
+  "descripcion": "Red de comunicaciones de referencia con 9 switches/racks (A-I) y 12 enlaces bidireccionales de fibra óptica.",
+  "unidad_costo": "minutos de inspección",
+  "inicio": "A",
+  "nodos": ["A", "B", "C", "D", "E", "F", "G", "H", "I"],
+  "posiciones": {
+    "A": [0, 2],
+    "B": [1, 2],
+    "C": [2, 2],
+    "D": [0, 1],
+    "E": [1, 1],
+    "F": [2, 1],
+    "G": [0, 0],
+    "H": [1, 0],
+    "I": [2, 0]
+  },
+  "aristas": [
+    {"id": 0, "u": "A", "v": "B", "costo": 2},
+    {"id": 1, "u": "B", "v": "C", "costo": 3},
+    {"id": 2, "u": "A", "v": "D", "costo": 4},
+    {"id": 3, "u": "B", "v": "E", "costo": 2},
+    {"id": 4, "u": "C", "v": "F", "costo": 4},
+    {"id": 5, "u": "D", "v": "E", "costo": 3},
+    {"id": 6, "u": "E", "v": "F", "costo": 2},
+    {"id": 7, "u": "D", "v": "G", "costo": 3},
+    {"id": 8, "u": "E", "v": "H", "costo": 3},
+    {"id": 9, "u": "F", "v": "I", "costo": 2},
+    {"id": 10, "u": "G", "v": "H", "costo": 2},
+    {"id": 11, "u": "H", "v": "I", "costo": 4}
+  ]
+}

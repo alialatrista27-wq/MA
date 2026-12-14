@@ -1,0 +1,188 @@
+{
+  "enlace_variado": "E-F (id=6)",
+  "punto_quiebre": 4,
+  "formula_tramo_1": "C*(t) = 39 + 2t para t <= 4",
+  "formula_tramo_2": "C*(t) = 43 + t para t >= 4",
+  "datos": [
+    {
+      "t": 1,
+      "W": 33,
+      "extra": 8,
+      "C_optimo": 41,
+      "C_teorico": 41,
+      "coincide_teorico": true,
+      "referencia_2W": 66,
+      "reduccion_pct": 37.88,
+      "emparejamiento": "{BF, DH}",
+      "aristas_duplicadas": [
+        3,
+        6,
+        7,
+        10
+      ],
+      "tramo": "t <= 4 (39 + 2t)"
+    },
+    {
+      "t": 2,
+      "W": 34,
+      "extra": 9,
+      "C_optimo": 43,
+      "C_teorico": 43,
+      "coincide_teorico": true,
+      "referencia_2W": 68,
+      "reduccion_pct": 36.76,
+      "emparejamiento": "{BF, DH}",
+      "aristas_duplicadas": [
+        3,
+        6,
+        7,
+        10
+      ],
+      "tramo": "t <= 4 (39 + 2t)"
+    },
+    {
+      "t": 3,
+      "W": 35,
+      "extra": 10,
+      "C_optimo": 45,
+      "C_teorico": 45,
+      "coincide_teorico": true,
+      "referencia_2W": 70,
+      "reduccion_pct": 35.71,
+      "emparejamiento": "{BF, DH}",
+      "aristas_duplicadas": [
+        3,
+        6,
+        7,
+        10
+      ],
+      "tramo": "t <= 4 (39 + 2t)"
+    },
+    {
+      "t": 4,
+      "W": 36,
+      "extra": 11,
+      "C_optimo": 47,
+      "C_teorico": 47,
+      "coincide_teorico": true,
+      "referencia_2W": 72,
+      "reduccion_pct": 34.72,
+      "emparejamiento": "{BD, FH}",
+      "aristas_duplicadas": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "tramo": "t <= 4 (39 + 2t)"
+    },
+    {
+      "t": 5,
+      "W": 37,
+      "extra": 11,
+      "C_optimo": 48,
+      "C_teorico": 48,
+      "coincide_teorico": true,
+      "referencia_2W": 74,
+      "reduccion_pct": 35.14,
+      "emparejamiento": "{BD, FH}",
+      "aristas_duplicadas": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "tramo": "t >= 4 (43 + t)"
+    },
+    {
+      "t": 6,
+      "W": 38,
+      "extra": 11,
+      "C_optimo": 49,
+      "C_teorico": 49,
+      "coincide_teorico": true,
+      "referencia_2W": 76,
+      "reduccion_pct": 35.53,
+      "emparejamiento": "{BD, FH}",
+      "aristas_duplicadas": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "tramo": "t >= 4 (43 + t)"
+    },
+    {
+      "t": 7,
+      "W": 39,
+      "extra": 11,
+      "C_optimo": 50,
+      "C_teorico": 50,
+      "coincide_teorico": true,
+      "referencia_2W": 78,
+      "reduccion_pct": 35.9,
+      "emparejamiento": "{BD, FH}",
+      "aristas_duplicadas": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "tramo": "t >= 4 (43 + t)"
+    },
+    {
+      "t": 8,
+      "W": 40,
+      "extra": 11,
+      "C_optimo": 51,
+      "C_teorico": 51,
+      "coincide_teorico": true,
+      "referencia_2W": 80,
+      "reduccion_pct": 36.25,
+      "emparejamiento": "{BD, FH}",
+      "aristas_duplicadas": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "tramo": "t >= 4 (43 + t)"
+    },
+    {
+      "t": 9,
+      "W": 41,
+      "extra": 11,
+      "C_optimo": 52,
+      "C_teorico": 52,
+      "coincide_teorico": true,
+      "referencia_2W": 82,
+      "reduccion_pct": 36.59,
+      "emparejamiento": "{BD, FH}",
+      "aristas_duplicadas": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "tramo": "t >= 4 (43 + t)"
+    },
+    {
+      "t": 10,
+      "W": 42,
+      "extra": 11,
+      "C_optimo": 53,
+      "C_teorico": 53,
+      "coincide_teorico": true,
+      "referencia_2W": 84,
+      "reduccion_pct": 36.9,
+      "emparejamiento": "{BD, FH}",
+      "aristas_duplicadas": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "tramo": "t >= 4 (43 + t)"
+    }
+  ]
+}

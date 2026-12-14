@@ -1,0 +1,13 @@
+id,enlace,u,v,costo_unitario,veces_recorrido,duplicaciones,aporte
+0,A-B,A,B,2,1,0,2
+1,B-C,B,C,3,1,0,3
+2,A-D,A,D,4,1,0,4
+3,B-E,B,E,2,2,1,4
+4,C-F,C,F,4,1,0,4
+5,D-E,D,E,3,1,0,3
+6,E-F,E,F,2,2,1,4
+7,D-G,D,G,3,2,1,6
+8,E-H,E,H,3,1,0,3
+9,F-I,F,I,2,1,0,2
+10,G-H,G,H,2,2,1,4
+11,H-I,H,I,4,1,0,4

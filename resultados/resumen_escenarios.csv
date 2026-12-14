@@ -1,0 +1,4 @@
+clave,escenario,W,impares,emparejamiento,extra,C_optimo,referencia_2W,reduccion_pct,verificacion
+base,Escenario Base (Topología nominal),34,"B,D,F,H","{BF, DH}",9,43,68,36.76,PASS
+degradacion_ef6,Escenario Degradación de enlace (EF = 6),38,"B,D,F,H","{BD, FH}",11,49,76,35.53,PASS
+caida_sin_cf,Escenario Caída de enlace (Sin CF),30,"B,C,D,H","{BC, DH}",8,38,60,36.67,PASS

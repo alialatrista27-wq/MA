@@ -1,0 +1,401 @@
+{
+  "nombre": "Escenario Caída de enlace (Sin CF)",
+  "inicio": "A",
+  "num_nodos": 9,
+  "num_aristas": 11,
+  "nodos": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+  ],
+  "aristas": [
+    {
+      "id": 0,
+      "u": "A",
+      "v": "B",
+      "costo": 2
+    },
+    {
+      "id": 1,
+      "u": "B",
+      "v": "C",
+      "costo": 3
+    },
+    {
+      "id": 2,
+      "u": "A",
+      "v": "D",
+      "costo": 4
+    },
+    {
+      "id": 3,
+      "u": "B",
+      "v": "E",
+      "costo": 2
+    },
+    {
+      "id": 5,
+      "u": "D",
+      "v": "E",
+      "costo": 3
+    },
+    {
+      "id": 6,
+      "u": "E",
+      "v": "F",
+      "costo": 2
+    },
+    {
+      "id": 7,
+      "u": "D",
+      "v": "G",
+      "costo": 3
+    },
+    {
+      "id": 8,
+      "u": "E",
+      "v": "H",
+      "costo": 3
+    },
+    {
+      "id": 9,
+      "u": "F",
+      "v": "I",
+      "costo": 2
+    },
+    {
+      "id": 10,
+      "u": "G",
+      "v": "H",
+      "costo": 2
+    },
+    {
+      "id": 11,
+      "u": "H",
+      "v": "I",
+      "costo": 4
+    }
+  ],
+  "metricas": {
+    "W": 30,
+    "extra": 8,
+    "C_optimo": 38,
+    "referencia_2W": 60,
+    "reduccion_pct": 36.67,
+    "pasos_totales": 14,
+    "enlaces_duplicados_count": 3
+  },
+  "paridad": {
+    "grados": {
+      "A": 2,
+      "B": 3,
+      "C": 1,
+      "D": 3,
+      "E": 4,
+      "F": 2,
+      "G": 2,
+      "H": 3,
+      "I": 2
+    },
+    "vertices_impares": [
+      "B",
+      "C",
+      "D",
+      "H"
+    ],
+    "es_euleriano_original": false
+  },
+  "matriz_distancias_impares": {
+    "B": {
+      "B": 0,
+      "C": 3,
+      "D": 5,
+      "H": 5
+    },
+    "C": {
+      "B": 3,
+      "C": 0,
+      "D": 8,
+      "H": 8
+    },
+    "D": {
+      "B": 5,
+      "C": 8,
+      "D": 0,
+      "H": 5
+    },
+    "H": {
+      "B": 5,
+      "C": 8,
+      "D": 5,
+      "H": 0
+    }
+  },
+  "emparejamiento": {
+    "parejas_optimas": [
+      [
+        "B",
+        "C"
+      ],
+      [
+        "D",
+        "H"
+      ]
+    ],
+    "etiqueta_optima": "{BC, DH}",
+    "costo_extra": 8,
+    "detalle_duplicaciones": [
+      {
+        "pareja": [
+          "B",
+          "C"
+        ],
+        "etiqueta": "BC",
+        "costo": 3,
+        "nodos": [
+          "B",
+          "C"
+        ],
+        "aristas_ids": [
+          1
+        ],
+        "enlaces": [
+          "B-C"
+        ]
+      },
+      {
+        "pareja": [
+          "D",
+          "H"
+        ],
+        "etiqueta": "DH",
+        "costo": 5,
+        "nodos": [
+          "D",
+          "G",
+          "H"
+        ],
+        "aristas_ids": [
+          7,
+          10
+        ],
+        "enlaces": [
+          "D-G",
+          "G-H"
+        ]
+      }
+    ],
+    "aristas_duplicadas_ids": [
+      1,
+      7,
+      10
+    ],
+    "emparejamientos_evaluados": [
+      {
+        "parejas": [
+          [
+            "B",
+            "C"
+          ],
+          [
+            "D",
+            "H"
+          ]
+        ],
+        "etiqueta": "{BC, DH}",
+        "costo": 8
+      },
+      {
+        "parejas": [
+          [
+            "B",
+            "D"
+          ],
+          [
+            "C",
+            "H"
+          ]
+        ],
+        "etiqueta": "{BD, CH}",
+        "costo": 13
+      },
+      {
+        "parejas": [
+          [
+            "B",
+            "H"
+          ],
+          [
+            "C",
+            "D"
+          ]
+        ],
+        "etiqueta": "{BH, CD}",
+        "costo": 13
+      }
+    ]
+  },
+  "circuito": {
+    "secuencia_nodos": [
+      "A",
+      "B",
+      "C",
+      "B",
+      "E",
+      "D",
+      "G",
+      "H",
+      "E",
+      "F",
+      "I",
+      "H",
+      "G",
+      "D",
+      "A"
+    ],
+    "secuencia_aristas": [
+      0,
+      1,
+      1,
+      3,
+      5,
+      7,
+      10,
+      8,
+      6,
+      9,
+      11,
+      10,
+      7,
+      2
+    ]
+  },
+  "tabla_auditoria": [
+    {
+      "id": 0,
+      "u": "A",
+      "v": "B",
+      "enlace": "A-B",
+      "costo_unitario": 2,
+      "veces_recorrido": 1,
+      "duplicaciones": 0,
+      "aporte": 2
+    },
+    {
+      "id": 1,
+      "u": "B",
+      "v": "C",
+      "enlace": "B-C",
+      "costo_unitario": 3,
+      "veces_recorrido": 2,
+      "duplicaciones": 1,
+      "aporte": 6
+    },
+    {
+      "id": 2,
+      "u": "A",
+      "v": "D",
+      "enlace": "A-D",
+      "costo_unitario": 4,
+      "veces_recorrido": 1,
+      "duplicaciones": 0,
+      "aporte": 4
+    },
+    {
+      "id": 3,
+      "u": "B",
+      "v": "E",
+      "enlace": "B-E",
+      "costo_unitario": 2,
+      "veces_recorrido": 1,
+      "duplicaciones": 0,
+      "aporte": 2
+    },
+    {
+      "id": 5,
+      "u": "D",
+      "v": "E",
+      "enlace": "D-E",
+      "costo_unitario": 3,
+      "veces_recorrido": 1,
+      "duplicaciones": 0,
+      "aporte": 3
+    },
+    {
+      "id": 6,
+      "u": "E",
+      "v": "F",
+      "enlace": "E-F",
+      "costo_unitario": 2,
+      "veces_recorrido": 1,
+      "duplicaciones": 0,
+      "aporte": 2
+    },
+    {
+      "id": 7,
+      "u": "D",
+      "v": "G",
+      "enlace": "D-G",
+      "costo_unitario": 3,
+      "veces_recorrido": 2,
+      "duplicaciones": 1,
+      "aporte": 6
+    },
+    {
+      "id": 8,
+      "u": "E",
+      "v": "H",
+      "enlace": "E-H",
+      "costo_unitario": 3,
+      "veces_recorrido": 1,
+      "duplicaciones": 0,
+      "aporte": 3
+    },
+    {
+      "id": 9,
+      "u": "F",
+      "v": "I",
+      "enlace": "F-I",
+      "costo_unitario": 2,
+      "veces_recorrido": 1,
+      "duplicaciones": 0,
+      "aporte": 2
+    },
+    {
+      "id": 10,
+      "u": "G",
+      "v": "H",
+      "enlace": "G-H",
+      "costo_unitario": 2,
+      "veces_recorrido": 2,
+      "duplicaciones": 1,
+      "aporte": 4
+    },
+    {
+      "id": 11,
+      "u": "H",
+      "v": "I",
+      "enlace": "H-I",
+      "costo_unitario": 4,
+      "veces_recorrido": 1,
+      "duplicaciones": 0,
+      "aporte": 4
+    }
+  ],
+  "verificacion": {
+    "valido": true,
+    "cierre": true,
+    "continuidad": true,
+    "cobertura_total": true,
+    "uso_unico_copias": true,
+    "coincidencia_costo": true,
+    "costo_recorrido": 38,
+    "costo_esperado": 38
+  }
+}
